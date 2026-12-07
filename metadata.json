@@ -1,0 +1,6 @@
+{
+  "name": "CASA / RÉGULATION",
+  "description": "Plateforme intelligente de supervision et de régulation du réseau autobus de Casablanca — Prototype SAEIV, GTFS historique et simulation pilote.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
